@@ -1,0 +1,315 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2868
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html lang="es" class="scroll-smooth">\
+<head>\
+    <meta charset="UTF-8">\
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">\
+    <title>TERMO. | Desaf\'eda los L\'edmites</title>\
+    <script src="https://cdn.tailwindcss.com"></script>\
+    <script>\
+        tailwind.config = \{\
+            theme: \{\
+                extend: \{\
+                    colors: \{\
+                        'neon-pink': '#FF0055',\
+                        'neon-cyan': '#00FFCC',\
+                        'neon-lime': '#CCFF00',\
+                        'dark-void': '#050505',\
+                    \},\
+                    fontFamily: \{\
+                        'anton': ['Anton', 'sans-serif'],\
+                        'space': ['Space Grotesk', 'sans-serif'],\
+                    \},\
+                    animation: \{\
+                        'marquee': 'marquee 15s linear infinite',\
+                        'float': 'float 6s ease-in-out infinite',\
+                        'float-delayed': 'float 6s ease-in-out 3s infinite',\
+                        'pulse-glow': 'pulse-glow 3s ease-in-out infinite',\
+                    \},\
+                    keyframes: \{\
+                        marquee: \{\
+                            '0%': \{ transform: 'translateX(0%)' \},\
+                            '100%': \{ transform: 'translateX(-100%)' \},\
+                        \},\
+                        float: \{\
+                            '0%, 100%': \{ transform: 'translateY(0)' \},\
+                            '50%': \{ transform: 'translateY(-20px)' \},\
+                        \},\
+                        'pulse-glow': \{\
+                            '0%, 100%': \{ opacity: 1 \},\
+                            '50%': \{ opacity: 0.6 \},\
+                        \}\
+                    \}\
+                \}\
+            \}\
+        \}\
+    </script>\
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">\
+    <style>\
+        body \{\
+            background-color: #050505;\
+            color: #ffffff;\
+            overflow-x: hidden;\
+        \}\
+        \
+        /* Custom Text Outline for that edgy look */\
+        .text-outline \{\
+            color: transparent;\
+            -webkit-text-stroke: 2px #FF0055;\
+        \}\
+        .text-outline-cyan \{\
+            color: transparent;\
+            -webkit-text-stroke: 2px #00FFCC;\
+        \}\
+\
+        /* Pure CSS Thermos Design */\
+        .css-thermos \{\
+            width: 140px;\
+            height: 380px;\
+            border-radius: 40px;\
+            position: relative;\
+            z-index: 10;\
+        \}\
+        .css-thermos::before \{\
+            content: '';\
+            position: absolute;\
+            top: -50px;\
+            left: 25px;\
+            width: 90px;\
+            height: 55px;\
+            background: #1a1a1a;\
+            border-radius: 12px 12px 0 0;\
+            box-shadow: inset -5px -5px 15px rgba(0,0,0,0.8), inset 5px 5px 10px rgba(255,255,255,0.1);\
+            z-index: 11;\
+        \}\
+        .css-thermos::after \{\
+            content: '';\
+            position: absolute;\
+            top: -15px;\
+            left: 20px;\
+            width: 100px;\
+            height: 20px;\
+            background: #333;\
+            border-radius: 10px;\
+            z-index: 12;\
+            box-shadow: 0 5px 10px rgba(0,0,0,0.5);\
+        \}\
+\
+        /* Thermos Variants */\
+        .thermos-pink \{\
+            background: linear-gradient(135deg, #FF0055, #8A0030);\
+            box-shadow: inset -15px -15px 30px rgba(0,0,0,0.6), inset 15px 15px 30px rgba(255,255,255,0.3), 0 0 60px rgba(255,0,85,0.5);\
+        \}\
+        .thermos-cyan \{\
+            background: linear-gradient(135deg, #00FFCC, #006655);\
+            box-shadow: inset -15px -15px 30px rgba(0,0,0,0.6), inset 15px 15px 30px rgba(255,255,255,0.3), 0 0 60px rgba(0,255,204,0.5);\
+        \}\
+        .thermos-lime \{\
+            background: linear-gradient(135deg, #CCFF00, #556600);\
+            box-shadow: inset -15px -15px 30px rgba(0,0,0,0.6), inset 15px 15px 30px rgba(255,255,255,0.3), 0 0 60px rgba(204,255,0,0.5);\
+        \}\
+\
+        /* Pattern overlay */\
+        .bg-grid \{\
+            background-size: 50px 50px;\
+            background-image: linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),\
+                              linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);\
+        \}\
+    </style>\
+</head>\
+<body class="font-space selection:bg-neon-lime selection:text-black">\
+\
+    <!-- Navbar -->\
+    <nav class="fixed w-full z-50 top-0 mix-blend-difference px-6 py-6 flex justify-between items-center">\
+        <div class="font-anton text-4xl tracking-widest text-white">TERMO.</div>\
+        <div class="hidden md:flex gap-8 font-bold text-sm tracking-widest uppercase">\
+            <a href="#origen" class="hover:text-neon-pink transition-colors">Origen</a>\
+            <a href="#coleccion" class="hover:text-neon-cyan transition-colors">Colecci\'f3n</a>\
+            <a href="#manifiesto" class="hover:text-neon-lime transition-colors">Manifiesto</a>\
+        </div>\
+        <button class="bg-white text-black font-anton px-6 py-2 text-xl hover:bg-neon-lime hover:scale-105 transition-all transform skew-x-[-10deg]">\
+            <span class="inline-block skew-x-[10deg]">COMPRAR</span>\
+        </button>\
+    </nav>\
+\
+    <!-- Hero Section -->\
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden bg-grid">\
+        <!-- Giant Background Text -->\
+        <div class="absolute w-full text-center z-0 opacity-20 pointer-events-none flex flex-col -gap-10">\
+            <h1 class="font-anton text-[15vw] leading-none text-outline">EXTREMO</h1>\
+            <h1 class="font-anton text-[15vw] leading-none text-outline-cyan">RADICAL</h1>\
+        </div>\
+\
+        <!-- Glowing Orbs -->\
+        <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-neon-pink rounded-full mix-blend-screen filter blur-[150px] opacity-50 animate-pulse-glow"></div>\
+        <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-neon-cyan rounded-full mix-blend-screen filter blur-[150px] opacity-50 animate-pulse-glow" style="animation-delay: 1.5s;"></div>\
+\
+        <!-- Hero Content -->\
+        <div class="container mx-auto px-6 relative z-10 flex flex-col md:flex-row items-center justify-between mt-20">\
+            <div class="md:w-1/2 mb-20 md:mb-0">\
+                <div class="inline-block bg-neon-lime text-black font-bold px-4 py-1 mb-6 transform -skew-x-12 uppercase tracking-widest text-sm">\
+                    <span class="inline-block skew-x-12">No es solo agua. Es combustible.</span>\
+                </div>\
+                <h2 class="font-anton text-6xl md:text-8xl leading-[0.9] mb-6 uppercase">\
+                    Rompe <br>\
+                    <span class="text-neon-pink">Las Reglas.</span><br>\
+                    Bebe <span class="text-neon-cyan">Diferente.</span>\
+                </h2>\
+                <p class="text-gray-400 text-lg md:text-xl mb-10 max-w-md font-space">\
+                    Dise\'f1ado para los que no encajan. Retenci\'f3n t\'e9rmica de 100 horas. Colores que queman retinas. Construcci\'f3n indestructible.\
+                </p>\
+                <a href="#coleccion" class="inline-flex items-center justify-center border-2 border-white px-8 py-4 font-anton text-2xl uppercase tracking-wider hover:bg-white hover:text-black transition-all group">\
+                    Explorar el Arsenal\
+                    <svg class="w-6 h-6 ml-4 transform group-hover:translate-x-2 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>\
+                </a>\
+            </div>\
+\
+            <div class="md:w-1/2 flex justify-center relative">\
+                <!-- Floating CSS Thermos -->\
+                <div class="relative animate-float">\
+                    <div class="css-thermos thermos-pink"></div>\
+                    <!-- Label on thermos -->\
+                    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 rotate-[-90deg] font-anton text-5xl text-white opacity-80 mix-blend-overlay tracking-widest">TERMO.</div>\
+                </div>\
+            </div>\
+        </div>\
+    </section>\
+\
+    <!-- Marquee Banner -->\
+    <div class="bg-neon-lime text-black py-4 border-y-4 border-black overflow-hidden relative z-20 transform -rotate-2 scale-105">\
+        <div class="whitespace-nowrap flex space-x-8 animate-marquee font-anton text-4xl uppercase">\
+            <span>\'95 HIDRATACI\'d3N AGRESIVA</span>\
+            <span>\'95 CERO COMPROMISOS</span>\
+            <span>\'95 COLORES T\'d3XICOS</span>\
+            <span>\'95 RINDE AL 200%</span>\
+            <span>\'95 HIDRATACI\'d3N AGRESIVA</span>\
+            <span>\'95 CERO COMPROMISOS</span>\
+            <span>\'95 COLORES T\'d3XICOS</span>\
+            <span>\'95 RINDE AL 200%</span>\
+            <span>\'95 HIDRATACI\'d3N AGRESIVA</span>\
+            <span>\'95 CERO COMPROMISOS</span>\
+            <span>\'95 COLORES T\'d3XICOS</span>\
+            <span>\'95 RINDE AL 200%</span>\
+        </div>\
+    </div>\
+\
+    <!-- Collection Section -->\
+    <section id="coleccion" class="py-32 relative bg-dark-void z-10">\
+        <div class="container mx-auto px-6">\
+            <h2 class="font-anton text-6xl md:text-8xl text-center mb-24 uppercase">\
+                Elige tu <span class="text-transparent bg-clip-text bg-gradient-to-r from-neon-pink to-neon-cyan">Veneno</span>\
+            </h2>\
+\
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-16 md:gap-8">\
+                <!-- Product 1 -->\
+                <div class="group relative flex flex-col items-center">\
+                    <div class="absolute inset-0 bg-neon-pink opacity-0 group-hover:opacity-10 blur-2xl transition-opacity duration-500 rounded-full"></div>\
+                    <div class="h-[450px] flex items-end pb-10 transition-transform duration-500 group-hover:-translate-y-6">\
+                        <div class="css-thermos thermos-pink scale-90"></div>\
+                    </div>\
+                    <h3 class="font-anton text-4xl mb-2">V\'d3RTICE MAGENTA</h3>\
+                    <p class="text-neon-pink font-bold tracking-widest mb-6">EDICI\'d3N LIMITADA</p>\
+                    <button class="w-full py-4 border border-gray-700 hover:border-neon-pink hover:bg-neon-pink/10 transition-colors font-anton text-xl tracking-wide uppercase">\
+                        Seleccionar\
+                    </button>\
+                </div>\
+\
+                <!-- Product 2 -->\
+                <div class="group relative flex flex-col items-center">\
+                    <div class="absolute inset-0 bg-neon-cyan opacity-0 group-hover:opacity-10 blur-2xl transition-opacity duration-500 rounded-full"></div>\
+                    <div class="h-[450px] flex items-end pb-10 transition-transform duration-500 group-hover:-translate-y-6">\
+                        <div class="css-thermos thermos-cyan scale-100"></div>\
+                    </div>\
+                    <h3 class="font-anton text-4xl mb-2">CERO ABSOLUTO</h3>\
+                    <p class="text-neon-cyan font-bold tracking-widest mb-6">M\'c1XIMA RETENCI\'d3N</p>\
+                    <button class="w-full py-4 border border-gray-700 hover:border-neon-cyan hover:bg-neon-cyan/10 transition-colors font-anton text-xl tracking-wide uppercase">\
+                        Seleccionar\
+                    </button>\
+                </div>\
+\
+                <!-- Product 3 -->\
+                <div class="group relative flex flex-col items-center">\
+                    <div class="absolute inset-0 bg-neon-lime opacity-0 group-hover:opacity-10 blur-2xl transition-opacity duration-500 rounded-full"></div>\
+                    <div class="h-[450px] flex items-end pb-10 transition-transform duration-500 group-hover:-translate-y-6">\
+                        <div class="css-thermos thermos-lime scale-90"></div>\
+                    </div>\
+                    <h3 class="font-anton text-4xl mb-2">RADIACTIVO</h3>\
+                    <p class="text-neon-lime font-bold tracking-widest mb-6">ALTO IMPACTO</p>\
+                    <button class="w-full py-4 border border-gray-700 hover:border-neon-lime hover:bg-neon-lime/10 transition-colors font-anton text-xl tracking-wide uppercase">\
+                        Seleccionar\
+                    </button>\
+                </div>\
+            </div>\
+        </div>\
+    </section>\
+\
+    <!-- Specs Section -->\
+    <section id="manifiesto" class="py-32 relative border-t border-gray-800 bg-grid">\
+        <div class="container mx-auto px-6">\
+            <div class="flex flex-col md:flex-row gap-16 items-center">\
+                <div class="md:w-1/2">\
+                    <h2 class="font-anton text-6xl md:text-7xl mb-8 leading-none">\
+                        F\'cdSICA <br>\
+                        <span class="text-outline-cyan">IMPOSIBLE.</span>\
+                    </h2>\
+                    <div class="space-y-8 font-space">\
+                        <div class="border-l-4 border-neon-cyan pl-6">\
+                            <h4 class="font-anton text-2xl text-neon-cyan mb-2">FR\'cdO CRIOG\'c9NICO</h4>\
+                            <p class="text-gray-400">Doble pared de acero inoxidable grado aeroespacial. Tu agua se mantiene helada por 100 horas. Literalmente desafiamos la termodin\'e1mica.</p>\
+                        </div>\
+                        <div class="border-l-4 border-neon-pink pl-6">\
+                            <h4 class="font-anton text-2xl text-neon-pink mb-2">ESCUDO T\'c1CTICO</h4>\
+                            <p class="text-gray-400">Recubrimiento en polvo de textura ruda. Resiste ca\'eddas, golpes y el apocalipsis. Si se abolla, te devolvemos el dinero.</p>\
+                        </div>\
+                        <div class="border-l-4 border-neon-lime pl-6">\
+                            <h4 class="font-anton text-2xl text-neon-lime mb-2">FLUJO DIRECTO</h4>\
+                            <p class="text-gray-400">Tapa de apertura r\'e1pida con sellado al vac\'edo. Nada de roscas lentas. Hidrataci\'f3n instant\'e1nea cuando tu cuerpo est\'e1 al l\'edmite.</p>\
+                        </div>\
+                    </div>\
+                </div>\
+                <div class="md:w-1/2 grid grid-cols-2 gap-4">\
+                    <div class="aspect-square bg-[#111] p-8 flex flex-col justify-center items-center text-center hover:bg-neon-pink hover:text-black transition-colors group">\
+                        <span class="font-anton text-6xl block mb-2 group-hover:scale-110 transition-transform">100<span class="text-2xl">H</span></span>\
+                        <span class="font-bold tracking-widest uppercase text-sm">Retenci\'f3n de Fr\'edo</span>\
+                    </div>\
+                    <div class="aspect-square bg-[#111] p-8 flex flex-col justify-center items-center text-center hover:bg-neon-cyan hover:text-black transition-colors group">\
+                        <span class="font-anton text-6xl block mb-2 group-hover:scale-110 transition-transform">48<span class="text-2xl">H</span></span>\
+                        <span class="font-bold tracking-widest uppercase text-sm">Retenci\'f3n de Calor</span>\
+                    </div>\
+                    <div class="aspect-square bg-[#111] p-8 flex flex-col justify-center items-center text-center hover:bg-neon-lime hover:text-black transition-colors group">\
+                        <span class="font-anton text-6xl block mb-2 group-hover:scale-110 transition-transform">0</span>\
+                        <span class="font-bold tracking-widest uppercase text-sm">Condensaci\'f3n</span>\
+                    </div>\
+                    <div class="aspect-square bg-[#111] p-8 flex flex-col justify-center items-center text-center hover:bg-white hover:text-black transition-colors group">\
+                        <span class="font-anton text-6xl block mb-2 group-hover:scale-110 transition-transform">\uc0\u8734 </span>\
+                        <span class="font-bold tracking-widest uppercase text-sm">Durabilidad</span>\
+                    </div>\
+                </div>\
+            </div>\
+        </div>\
+    </section>\
+\
+    <!-- Footer -->\
+    <footer class="bg-black py-20 border-t-8 border-neon-pink">\
+        <div class="container mx-auto px-6 text-center flex flex-col items-center">\
+            <h1 class="font-anton text-8xl mb-6 text-transparent bg-clip-text bg-gradient-to-r from-neon-pink via-neon-cyan to-neon-lime animate-pulse">TERMO.</h1>\
+            <p class="font-bold tracking-widest uppercase text-gray-500 mb-10">La hidrataci\'f3n no es un juego.</p>\
+            \
+            <div class="flex space-x-6 mb-16">\
+                <a href="#" class="w-12 h-12 rounded-full border-2 border-white flex items-center justify-center hover:border-neon-pink hover:text-neon-pink transition-colors">IG</a>\
+                <a href="#" class="w-12 h-12 rounded-full border-2 border-white flex items-center justify-center hover:border-neon-cyan hover:text-neon-cyan transition-colors">X</a>\
+                <a href="#" class="w-12 h-12 rounded-full border-2 border-white flex items-center justify-center hover:border-neon-lime hover:text-neon-lime transition-colors">TT</a>\
+            </div>\
+            \
+            <p class="text-sm text-gray-700 font-space">&copy; 2026 TERMO. Todos los derechos reservados. No hacemos devoluciones si el color lastima tus ojos.</p>\
+        </div>\
+    </footer>\
+\
+</body>\
+</html>}
